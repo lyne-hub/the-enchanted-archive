@@ -61,7 +61,7 @@ st.markdown("""
 
 @font-face {
       font-family: 'HarryPotter';
-    src: url('/app/static/harryp.TTF') format('truetype');
+    src: url('./app/static/harryp.TTF') format('truetype');
     
 }
 
@@ -71,7 +71,7 @@ st.markdown("""
             rgba(10, 12, 10, 0.48),
             rgba(10, 12, 10, 0.68)
         ),
-        url('/app/static/Poudlard.jpg');
+        url('./app/static/Poudlard.jpg');
 
     background-size: cover;
     background-position: center;
